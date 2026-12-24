@@ -10,8 +10,7 @@ from crewai import LLM, Agent, Crew, Task
 
 
 def write_report(topic: str, sources: str, api_key: str) -> str:
-    # Groq speaks the OpenAI API, so we use CrewAI's built-in OpenAI client.
-    # The first "openai/" is removed by CrewAI, leaving "openai/gpt-oss-120b".
+    # The first "openai/" is removed by CrewAI, leaving "openai/gpt-oss-120b"
     llm = LLM(
         model="openai/openai/gpt-oss-120b",
         custom_openai=True,
